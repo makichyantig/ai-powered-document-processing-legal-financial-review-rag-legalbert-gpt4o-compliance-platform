@@ -106,31 +106,31 @@ This platform combines **Legal BERT** and **GPT-4o** in a **Retrieval-Augmented 
     <tbody>
         <tr>
             <td>
-                <video src=" " controls preload>
+                <video src="https://github.com/user-attachments/assets/4e25c681-e78b-43d1-9850-00b6f00c21c8" controls preload>
                     Your browser does not support the video tag.
                 </video>
             </td>
             <td>
-                <video src=" " controls preload>
-                    Your browser does not support the video tag.
-                </video>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <video src=" " controls preload>
-                    Your browser does not support the video tag.
-                </video>
-            </td>
-            <td>
-                <video src=" " controls preload>
+                <video src="https://github.com/user-attachments/assets/f2e71de4-ac22-4102-b541-3a75637dde5c" controls preload>
                     Your browser does not support the video tag.
                 </video>
             </td>
         </tr>
         <tr>
             <td>
-                <video src=" " controls preload>
+                <video src="https://github.com/user-attachments/assets/5dad16c6-b9ae-4b4c-ac19-97e23dc1947f" controls preload>
+                    Your browser does not support the video tag.
+                </video>
+            </td>
+            <td>
+                <video src="https://github.com/user-attachments/assets/59d06423-1fca-4473-af1f-0acaa66b78d9" controls preload>
+                    Your browser does not support the video tag.
+                </video>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <video src="https://github.com/user-attachments/assets/3fe8d0c1-a525-4780-9c12-4513486f1058" controls preload>
                     Your browser does not support the video tag.
                 </video>
             </td>
